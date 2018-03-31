@@ -15,4 +15,13 @@ How computer can find those colors?
 
 TODO: write about current color guessing (k-means require k known in advance!)
 
+Result:
+
 ![http://i.imgur.com/HYYPVuK.png](http://i.imgur.com/HYYPVuK.png)
+
+Quite good, but still it's too many colors! Let's group (reduce) them!
+
+TODO: reduce algorithm
+TODO: reduced colors img
+
+TODO: original image color swap
