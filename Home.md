@@ -15,7 +15,7 @@ How computer can find those colors?
 
 TODO: write about current color guessing (k-means require k known in advance!)
 
-Result:
+Result (max dist: 1500, initial splits: 8):
 
 ![http://i.imgur.com/HYYPVuK.png](http://i.imgur.com/HYYPVuK.png)
 
