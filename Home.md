@@ -2,7 +2,14 @@ Small weekend project for fun and learning purposes.
 
 Target is simple: take notes image -> find out "basic" colors of image -> replace all colors with "basic" colors.
 
-`<img src=https://i.imgur.com/bPFwL>`
+We take our sample picture:
+![https://i.imgur.com/KgokT3I.jpg](https://i.imgur.com/KgokT3I.jpg)
 
-`<blockquote class="imgur-embed-pub" lang="en" data-id="a/bPFwL"><a href="//imgur.com/bPFwL"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>`
-![aaaaaaaa](https://imgur.com/36NJtMQ)
+Choose 256x256 random pixels from it, and sort them. We obtain such data:
+
+![http://i.imgur.com/s8Gv00y.png](http://i.imgur.com/s8Gv00y.png)
+
+There are two "basic" colors: green (marker) and white (background). As we can see, background takes ~90% of "space".
+
+How computer can find those colors?
+
