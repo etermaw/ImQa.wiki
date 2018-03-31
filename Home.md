@@ -15,9 +15,13 @@ How computer can find those colors?
 
 TODO: write about current color guessing (k-means require k known in advance!)
 
-Result (max dist: 1500, initial splits: 8):
+Result (max dist: 1500, initial splits: 8, only variance):
 
 ![http://i.imgur.com/HYYPVuK.png](http://i.imgur.com/HYYPVuK.png)
+
+Result (max dist: (1500, 15), initial splits: 4, variance & abs(median - mean))
+
+![http://i.imgur.com/FLO1DeT.png](http://i.imgur.com/FLO1DeT.png)
 
 Quite good, but still it's too many colors! Let's group (reduce) them!
 
