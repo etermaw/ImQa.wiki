@@ -13,6 +13,6 @@ There are two "basic" colors: green (marker) and white (background). As we can s
 
 How computer can find those colors?
 
-TODO: write abut current color guessing (k-means require k known in advance!)
+TODO: write about current color guessing (k-means require k known in advance!)
 
 ![http://i.imgur.com/HYYPVuK.png](http://i.imgur.com/HYYPVuK.png)
